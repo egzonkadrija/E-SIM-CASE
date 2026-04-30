@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(start \"\" \"C:/Users/egzon/Downloads/yougo-case-study.html\")",
+      "Bash(unzip:*)"
+    ]
+  }
+}
